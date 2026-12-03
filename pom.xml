@@ -4,8 +4,8 @@
 	<groupId>in.javahome</groupId>
 	<artifactId>myweb</artifactId>
 	<packaging>war</packaging>
-	<version>8.6.9</version>
-	<name>Java Home myweb</name>
+	<version>8.7.4</version>
+	<name>Java Home myweb5</name>
 	<url>http://maven.apache.org</url>
 	
 	<properties>
