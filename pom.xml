@@ -33,7 +33,7 @@
 		
 		<repository>
 		    <id>nexusRepo</id>
-		    <url>http:13.217.84.20:8081/repository/mymaven//</url>
+		    <url>http://44.204.130.181:8081/repository/myrepo/</url>
 		</repository>
   	</distributionManagement>
 	
