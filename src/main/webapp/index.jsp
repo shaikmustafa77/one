@@ -1059,7 +1059,7 @@
     <!-- Newsletter Section -->
     <section class="newsletter">
         <div class="container">
-            <h2>Stay Updated</h2>
+            <h2>Thanks for reaching us and shopping us</h2>
             <p>Subscribe to our newsletter and get 10% off your first order plus exclusive access to sales and new arrivals.</p>
             <form class="newsletter-form">
                 <input type="email" placeholder="Enter your email address" required>
