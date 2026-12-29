@@ -1059,8 +1059,8 @@
     <!-- Newsletter Section -->
     <section class="newsletter">
         <div class="container">
-            <h2>Thanks for reaching us and shopping us</h2>
-            <p>Subscribe to our newsletter and get 10% off your first order plus exclusive access to sales and new arrivals.</p>
+            <h2>Thanks for shopping us</h2>
+            <p>Subscribe to our newsletter and get 5% off your first order plus exclusive access to sales and new arrivals.</p>
             <form class="newsletter-form">
                 <input type="email" placeholder="Enter your email address" required>
                 <button type="submit">Subscribe</button>
